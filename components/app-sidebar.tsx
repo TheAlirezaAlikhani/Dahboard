@@ -173,7 +173,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         
         <TeamSwitcher teams={data.teams} />
         </Link>
-        <ModeToggle/>
+        
        
       </SidebarHeader>
       <SidebarContent>

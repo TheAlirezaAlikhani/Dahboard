@@ -7,7 +7,7 @@ export function Navbar
 () {
     return (
         <header className=" bg-background border border-l-0 border-r-0 flex w-full bg- z-1  h-16  items-center gap-2 transition-[width,height] ease-linear group-has-data-[collapsible=icon]/sidebar-wrapper:h-12">
-        <div className="flex items-center  gap-2 px-4">
+        <div className="flex flex-1 items-center  gap-2 px-4">
           <SidebarTrigger className="-ml-1" />
           <Separator
             orientation="vertical"
@@ -26,9 +26,9 @@ export function Navbar
               </BreadcrumbItem>
             </BreadcrumbList>
           </Breadcrumb>
-        
+          
         </div>
-      
+      <div className="flex-none p-3"><ModeToggle/></div>
       </header>
 
     )

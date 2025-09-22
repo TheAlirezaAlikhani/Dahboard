@@ -19,7 +19,7 @@ export default function DashboardLayout({
 
     <>
     
-    <NextTopLoader />
+    <NextTopLoader showSpinner= {false}/>
       <SidebarProvider>
         <AppSidebar />
         <SidebarInset>

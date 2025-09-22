@@ -6,11 +6,12 @@ export const maxDuration = 30;
 
 export async function POST(req: Request) {
     const openrouter = createOpenRouter({
-        apiKey: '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',});
+        apiKey: process.env.OPENROUTER_API_KEY ,});
+        //  
   const { messages }: { messages: UIMessage[] } = await req.json();
 
   const result = streamText({
-    model: openrouter.chat('openai/gpt-3.5-turbo'),
+    model: openrouter.chat('x-ai/grok-4-fast:free'),
     messages: convertToModelMessages(messages),
   });
 
